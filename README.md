@@ -47,11 +47,10 @@ Completed – Fully Functional.
 MARK I Front (MARK I Front.jpg)
 
 ### Front View
-![MARK I Front](MARK-I-Front.jpeg)
-![MARK-I Side](MARK-I Side.jpeg)
+MARK-I Side (MARK-I Side.jpeg)
 
 ### Wiring and Connections
-![MARK I Wi‑Fi RC Car Wiring Guide](MARK I Wi‑Fi RC Car Wiring Guide.png)
+MARK I Wi‑Fi RC Car Wiring Guide (MARK I Wi‑Fi RC Car Wiring Guide.png)
 
 
 ## 👨‍💻 Developer
