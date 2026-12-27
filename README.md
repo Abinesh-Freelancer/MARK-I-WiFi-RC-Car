@@ -41,6 +41,18 @@ MARK I is a Wi-Fi controlled robotic car developed using the ESP32 microcontroll
 ## 🚀 Project Status
 
 Completed – Fully Functional.
+## 📸 Project Gallery
+
+### MARK I – Final Build
+MARK I Front (MARK I Front.jpg)
+
+### Front View
+![MARK I Front](MARK-I-Front.jpeg)
+![MARK-I Side](MARK-I Side.jpeg)
+
+### Wiring and Connections
+![MARK I Wi‑Fi RC Car Wiring Guide](MARK I Wi‑Fi RC Car Wiring Guide.png)
+
 
 ## 👨‍💻 Developer
 
